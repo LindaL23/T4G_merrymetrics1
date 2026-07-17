@@ -41,7 +41,7 @@ body{
 }
 
 .card-header{
-    height: 90px;
+    height: 90px;   1qq
 }
 
 .purple{
@@ -78,6 +78,28 @@ body{
 }
 
 
+
+
+
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+
+.logo{
+    width:15px;
+    height:15px;
+    background:#eb8322;
+    color:#ffd54f;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    font-weight:bold;
+}
 
 
 
