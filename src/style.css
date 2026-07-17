@@ -40,6 +40,22 @@ body{
     width: 250px;
 }
 
+
+.brown{
+    background: brown;
+}
+.pink{
+    background: rgb(183, 45, 68);
+}
+.green{
+    background: #17b53f;
+}
+
+
+.red{
+   background: red
+}
+
 .card-header{
     height: 90px;
 }
